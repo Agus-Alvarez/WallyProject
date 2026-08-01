@@ -1,0 +1,47 @@
+Test de wally:
+
+conversation: funciona bien 
+	coloquial: Si
+	memoria: Si
+	búsqueda de datos: Si
+
+- Funcionalidades
+write_name: si (deberia decir "¡Claro! Escribiré 'María' en la pelota" despues de escribir y no antes)
+[09:54:02] You: Hola Wally, puedes escribir María
+[09:54:02] [ACTION] Confirmation: I will write 'María' on the ball
+[09:54:02] [ACTION] Writing 'María'...
+[09:54:45] Wally: ¡Claro! Escribiré 'María' en la pelota.
+[09:54:45] [ACTION] Completed writing 'María'
+
+	       hubo un error en una interaccion 
+[09:53:02] You: Hola Wally, ¿puedes escribir a gustín?
+[09:53:02] [ACTION] Confirmation: I will write 'un nombre desconocido' on the ball
+[09:53:02] [ACTION] Writing 'DEMO'...
+[09:53:41] Wally: ¡Claro! Voy a escribir 'Agustín'.
+[09:53:41] [ACTION] Completed writing 'DEMO'
+
+robot_command: 
+	Coodernadas actuales: Si
+	go_to_x: Si (deberia decir "Moviendo a la posición de inicio." antes de moverce )
+[09:58:10] You: Puedes ir a tu posición de inicio
+[09:58:10] [ACTION] Confirmation: I will execute command: home
+[09:58:10] [ACTION] Executing command: home
+[09:58:15] Wally: Moviendo a la posición de inicio.
+[09:58:15] [ACTION] Command 'home' completed
+
+get_joint_status: Si
+
+get_workspace_limits: Si.
+
+save_current_position: funciona bien
+
+delete_positions: funciona bien
+
+list_positions: funciona bien
+
+move_secuence: funciona perfecto
+[18:42:57] You: Puedes ir de Home a posición 1 a posición 2 a User
+[18:42:57] [ACTION] Confirmation: Executing action: move_sequence
+[18:42:57] Wally: ¡Entendido! Iniciando ruta de home a posición 1 a posición 2 a usuario.
+[18:43:11] [ACTION] Sequence completed.
+[18:43:11] Wally: Secuencia completada con éxito.

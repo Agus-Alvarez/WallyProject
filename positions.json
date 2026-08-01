@@ -1,0 +1,44 @@
+{
+  "home": {
+    "x": 200,
+    "y": 0,
+    "z": 200,
+    "description": "Home position"
+  },
+  "pen": {
+    "x": 300,
+    "y": 200,
+    "z": 100,
+    "description": "Pen holder position"
+  },
+  "ball": {
+    "x": 250,
+    "y": 100,
+    "z": 100,
+    "description": "Ball location"
+  },
+  "user": {
+    "x": 526,
+    "y": -247,
+    "z": 282,
+    "description": "User hand position - delivery point"
+  },
+  "writing_area": {
+    "x": 250,
+    "y": 100,
+    "z": 85,
+    "description": "Writing position on ball"
+  },
+  "position_2": {
+    "x": 293,
+    "y": 79,
+    "z": 182,
+    "description": "Custom position"
+  },
+  "position_1": {
+    "x": 207,
+    "y": 0,
+    "z": 112,
+    "description": "Custom position"
+  }
+}

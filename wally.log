@@ -1,0 +1,275 @@
+2026-05-26 19:43:55 - __main__                  - INFO     - Starting Wally - Intelligent Writing Robot
+2026-05-26 19:43:55 - __main__                  - INFO     - ============================================================
+2026-05-26 19:43:55 - __main__                  - INFO     - Configuration loaded from config.json
+2026-05-26 19:43:55 - __main__                  - INFO     - Initializing GUI...
+2026-05-26 19:43:56 - __main__                  - INFO     - Initializing command logger (for stats)...
+2026-05-26 19:43:56 - __main__                  - INFO     - Initializing voice system...
+2026-05-26 19:43:56 - voice_handler_updated     - INFO     - Loading voice system...
+2026-05-26 19:43:56 - voice_handler_updated     - INFO     - Loaded 10 interactions from 'conversation_history.json'.
+2026-05-26 19:43:56 - voice_handler_updated     - INFO     - Loading Whisper model (base)...
+2026-05-26 19:43:58 - voice_handler_updated     - INFO     - Initializing pygame mixer...
+2026-05-26 19:43:59 - voice_handler_updated     - INFO     - Starting TTS worker...
+2026-05-26 19:43:59 - voice_handler_updated     - INFO     - TTS worker started
+2026-05-26 19:43:59 - voice_handler_updated     - INFO     - Voice system initialized
+2026-05-26 19:43:59 - __main__                  - INFO     - Initializing robot controller...
+2026-05-26 19:43:59 - robot_actions_integratedV4 - INFO     - Initializing robot controller...
+2026-05-26 19:43:59 - position_manager          - INFO     - Loaded 7 positions from positions.json
+2026-05-26 19:43:59 - position_manager          - INFO     - Position manager initialized with file: positions.json
+2026-05-26 19:43:59 - robot_actions_integratedV4 - INFO     - Robot controller initialized
+2026-05-26 19:43:59 - __main__                  - INFO     - Connecting Position Manager to Language Managers...
+2026-05-26 19:43:59 - language_manager          - INFO     - Position manager set in LanguageManager.
+2026-05-26 19:43:59 - language_manager          - INFO     - Position manager set in LanguageManager.
+2026-05-26 19:43:59 - __main__                  - INFO     - Wally system initialized successfully
+2026-05-26 19:43:59 - __main__                  - INFO     - ============================================================
+2026-05-26 19:43:59 - __main__                  - INFO     - Starting robot connection sequence...
+2026-05-26 19:43:59 - robot_actions_integratedV4 - INFO     - Connecting to robot at 127.0.0.1:502...
+2026-05-26 19:43:59 - robot_actions_integratedV4 - INFO     - Robot connected successfully
+2026-05-26 19:43:59 - __main__                  - INFO     - Robot connected successfully
+2026-05-26 19:43:59 - __main__                  - INFO     - System ready
+2026-05-26 19:43:59 - __main__                  - INFO     - 
+============================== SYSTEM INSTRUCTIONS ==============================
+- Press button in GUI to talk to Wally
+- Say 'write [name]' to write names
+- Chat normally for conversation
+- Say 'goodbye' to exit
+=================================================================================
+2026-05-26 19:43:59 - voice_handler_updated     - INFO     - Voice output queued: Hello! I'm Wally. Press the button to talk to me....
+2026-05-26 19:43:59 - __main__                  - INFO     - System ready - waiting for user interaction (Press Ctrl+C to exit)
+2026-05-26 19:44:09 - __main__                  - INFO     - Language change requested: es
+2026-05-26 19:44:09 - voice_handler_updated     - INFO     - Language set to: Español
+2026-05-26 19:44:09 - __main__                  - INFO     - Language changed to: Español
+2026-05-26 19:44:14 - __main__                  - INFO     - Triggering listening session...
+2026-05-26 19:44:14 - __main__                  - INFO     - LISTEN_CYCLE: Started
+2026-05-26 19:44:14 - voice_handler_updated     - INFO     - Starting audio capture...
+2026-05-26 19:44:14 - voice_handler_updated     - INFO     - Recording audio (5 seconds)...
+2026-05-26 19:44:20 - voice_handler_updated     - INFO     - Recording complete (80000 samples)
+2026-05-26 19:44:20 - voice_handler_updated     - INFO     - Starting Whisper transcription...
+2026-05-26 19:44:21 - voice_handler_updated     - INFO     - Transcribed: '¿Cómo estás hoy?'
+2026-05-26 19:44:21 - voice_handler_updated     - INFO     - Sending to LLM for processing...
+2026-05-26 19:44:25 - httpx                     - INFO     - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 19:44:25 - voice_handler_updated     - INFO     - LLM Response JSON:
+{
+  "action": "conversation",
+  "data": null,
+  "response": "\u00a1Hola! Siempre estoy listo para ayudarte. \u00bfEn qu\u00e9 puedo asistirte hoy?"
+}
+2026-05-26 19:44:25 - voice_handler_updated     - INFO     - Voice processing complete
+2026-05-26 19:44:25 - __main__                  - INFO     - LISTEN_CYCLE: Transcribed: '¿Cómo estás hoy?'
+2026-05-26 19:44:25 - __main__                  - INFO     - CONFIRMATION_NEEDED: Starting conversation
+2026-05-26 19:44:25 - __main__                  - INFO     - ACTION: Conversation response
+2026-05-26 19:44:25 - voice_handler_updated     - INFO     - Voice output queued: ¡Hola! Siempre estoy listo para ayudarte. ¿En qué ...
+2026-05-26 19:44:25 - __main__                  - INFO     - LISTEN_CYCLE: Entering finally block
+2026-05-26 19:44:25 - __main__                  - INFO     - LISTEN_CYCLE: Completed
+2026-05-26 19:44:42 - __main__                  - INFO     - Triggering listening session...
+2026-05-26 19:44:42 - __main__                  - INFO     - LISTEN_CYCLE: Started
+2026-05-26 19:44:42 - voice_handler_updated     - INFO     - Starting audio capture...
+2026-05-26 19:44:42 - voice_handler_updated     - INFO     - Recording audio (5 seconds)...
+2026-05-26 19:44:47 - voice_handler_updated     - INFO     - Recording complete (80000 samples)
+2026-05-26 19:44:47 - voice_handler_updated     - INFO     - Starting Whisper transcription...
+2026-05-26 19:44:48 - voice_handler_updated     - INFO     - Transcribed: '¿Cuál y cuáles son tus posiciones conocidas?'
+2026-05-26 19:44:48 - voice_handler_updated     - INFO     - Sending to LLM for processing...
+2026-05-26 19:44:49 - httpx                     - INFO     - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 19:44:49 - voice_handler_updated     - INFO     - LLM Response JSON:
+{
+  "action": "list_positions",
+  "data": null,
+  "response": "Mis posiciones conocidas son: home, pen, ball, user, writing_area, position_2, position_1"
+}
+2026-05-26 19:44:49 - voice_handler_updated     - INFO     - Voice processing complete
+2026-05-26 19:44:49 - __main__                  - INFO     - LISTEN_CYCLE: Transcribed: '¿Cuál y cuáles son tus posiciones conocidas?'
+2026-05-26 19:44:49 - __main__                  - INFO     - CONFIRMATION_NEEDED: I will show you my known positions
+2026-05-26 19:44:49 - __main__                  - INFO     - ACTION: Listing known positions
+2026-05-26 19:44:49 - voice_handler_updated     - INFO     - Voice output queued: Mis posiciones conocidas son: home, pen, ball, use...
+2026-05-26 19:44:49 - __main__                  - INFO     - POSITION: home: X=200, Y=0, Z=200 - Home position
+2026-05-26 19:44:49 - __main__                  - INFO     - POSITION: pen: X=300, Y=200, Z=100 - Pen holder position
+2026-05-26 19:44:49 - __main__                  - INFO     - POSITION: ball: X=250, Y=100, Z=100 - Ball location
+2026-05-26 19:44:49 - __main__                  - INFO     - POSITION: user: X=526, Y=-247, Z=282 - User hand position - delivery point
+2026-05-26 19:44:49 - __main__                  - INFO     - POSITION: writing_area: X=250, Y=100, Z=85 - Writing position on ball
+2026-05-26 19:44:49 - __main__                  - INFO     - POSITION: position_2: X=293, Y=79, Z=182 - Custom position
+2026-05-26 19:44:49 - __main__                  - INFO     - POSITION: position_1: X=207, Y=0, Z=112 - Custom position
+2026-05-26 19:44:50 - __main__                  - INFO     - LISTEN_CYCLE: Entering finally block
+2026-05-26 19:44:50 - __main__                  - INFO     - LISTEN_CYCLE: Completed
+2026-05-26 19:45:10 - __main__                  - INFO     - Triggering listening session...
+2026-05-26 19:45:10 - __main__                  - INFO     - LISTEN_CYCLE: Started
+2026-05-26 19:45:10 - voice_handler_updated     - INFO     - Starting audio capture...
+2026-05-26 19:45:10 - voice_handler_updated     - INFO     - Recording audio (5 seconds)...
+2026-05-26 19:45:15 - voice_handler_updated     - INFO     - Recording complete (80000 samples)
+2026-05-26 19:45:15 - voice_handler_updated     - INFO     - Starting Whisper transcription...
+2026-05-26 19:45:17 - voice_handler_updated     - INFO     - Transcribed: '¿Cuál te puedes mover de la posición 1 a la 2 a Home?'
+2026-05-26 19:45:17 - voice_handler_updated     - INFO     - Sending to LLM for processing...
+2026-05-26 19:45:19 - httpx                     - INFO     - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 19:45:19 - voice_handler_updated     - INFO     - LLM Response JSON:
+{
+  "action": "move_sequence",
+  "data": [
+    "position_1",
+    "position_2",
+    "home"
+  ],
+  "response": "\u00a1Entendido! Iniciando ruta de la posici\u00f3n 1 a la posici\u00f3n 2 y luego a la posici\u00f3n de inicio."
+}
+2026-05-26 19:45:19 - voice_handler_updated     - INFO     - Voice processing complete
+2026-05-26 19:45:19 - __main__                  - INFO     - LISTEN_CYCLE: Transcribed: '¿Cuál te puedes mover de la posición 1 a la 2 a Home?'
+2026-05-26 19:45:19 - __main__                  - INFO     - CONFIRMATION_NEEDED: Executing action: move_sequence
+2026-05-26 19:45:19 - __main__                  - INFO     - ACTION: Executing move sequence: ['position_1', 'position_2', 'home']
+2026-05-26 19:45:19 - voice_handler_updated     - INFO     - Voice output queued: ¡Entendido! Iniciando ruta de la posición 1 a la p...
+2026-05-26 19:45:19 - robot_actions_integratedV4 - INFO     - Executing movement sequence: ['position_1', 'position_2', 'home']
+2026-05-26 19:45:19 - robot_actions_integratedV4 - INFO     - SEQ: Moving to position_1...
+2026-05-26 19:45:19 - robot_actions_integratedV4 - INFO     - Moving to position: position_1
+2026-05-26 19:45:19 - robot_actions_integratedV4 - INFO     - Moving to position_1: [207, 0, 112]
+2026-05-26 19:45:19 - robot_actions_integratedV4 - INFO     - Position 'position_1' reached
+2026-05-26 19:45:19 - robot_actions_integratedV4 - INFO     - SEQ: Arrived at position_1.
+2026-05-26 19:45:20 - robot_actions_integratedV4 - INFO     - SEQ: Moving to position_2...
+2026-05-26 19:45:20 - robot_actions_integratedV4 - INFO     - Moving to position: position_2
+2026-05-26 19:45:20 - robot_actions_integratedV4 - INFO     - Moving to position_2: [293, 79, 182]
+2026-05-26 19:45:21 - robot_actions_integratedV4 - INFO     - Position 'position_2' reached
+2026-05-26 19:45:21 - robot_actions_integratedV4 - INFO     - SEQ: Arrived at position_2.
+2026-05-26 19:45:22 - robot_actions_integratedV4 - INFO     - SEQ: Moving to home...
+2026-05-26 19:45:22 - robot_actions_integratedV4 - INFO     - Moving to position: home
+2026-05-26 19:45:22 - robot_actions_integratedV4 - INFO     - Moving to home: [200, 0, 200]
+2026-05-26 19:45:23 - robot_actions_integratedV4 - INFO     - Position 'home' reached
+2026-05-26 19:45:23 - robot_actions_integratedV4 - INFO     - SEQ: Arrived at home.
+2026-05-26 19:45:24 - robot_actions_integratedV4 - INFO     - Movement sequence completed successfully.
+2026-05-26 19:45:24 - voice_handler_updated     - INFO     - Voice output queued: Secuencia completada con éxito....
+2026-05-26 19:45:24 - __main__                  - INFO     - LISTEN_CYCLE: Entering finally block
+2026-05-26 19:45:24 - __main__                  - INFO     - LISTEN_CYCLE: Completed
+2026-05-26 19:45:44 - __main__                  - INFO     - Triggering listening session...
+2026-05-26 19:45:44 - __main__                  - INFO     - LISTEN_CYCLE: Started
+2026-05-26 19:45:44 - voice_handler_updated     - INFO     - Starting audio capture...
+2026-05-26 19:45:44 - voice_handler_updated     - INFO     - Recording audio (5 seconds)...
+2026-05-26 19:45:50 - voice_handler_updated     - INFO     - Recording complete (80000 samples)
+2026-05-26 19:45:50 - voice_handler_updated     - INFO     - Starting Whisper transcription...
+2026-05-26 19:45:51 - voice_handler_updated     - INFO     - Transcribed: 'valiendo a la posición del suario'
+2026-05-26 19:45:51 - voice_handler_updated     - INFO     - Sending to LLM for processing...
+2026-05-26 19:45:52 - httpx                     - INFO     - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 19:45:52 - voice_handler_updated     - INFO     - LLM Response JSON:
+{
+  "action": "robot_command",
+  "data": "go_to_user",
+  "response": "Moviendo a la posici\u00f3n del usuario."
+}
+2026-05-26 19:45:52 - voice_handler_updated     - INFO     - Voice processing complete
+2026-05-26 19:45:52 - __main__                  - INFO     - LISTEN_CYCLE: Transcribed: 'valiendo a la posición del suario'
+2026-05-26 19:45:52 - __main__                  - INFO     - CONFIRMATION_NEEDED: I will execute command: go_to_user
+2026-05-26 19:45:52 - __main__                  - INFO     - ACTION: Robot command 'go_to_user'
+2026-05-26 19:45:52 - voice_handler_updated     - INFO     - Voice output queued: Moviendo a la posición del usuario....
+2026-05-26 19:45:52 - robot_actions_integratedV4 - INFO     - Moving to position: user
+2026-05-26 19:45:52 - robot_actions_integratedV4 - INFO     - Moving to user: [526, -247, 282]
+2026-05-26 19:45:57 - robot_actions_integratedV4 - INFO     - Position 'user' reached
+2026-05-26 19:45:57 - __main__                  - INFO     - LISTEN_CYCLE: Entering finally block
+2026-05-26 19:45:57 - __main__                  - INFO     - LISTEN_CYCLE: Completed
+2026-05-26 19:46:02 - __main__                  - INFO     - Triggering listening session...
+2026-05-26 19:46:02 - __main__                  - INFO     - LISTEN_CYCLE: Started
+2026-05-26 19:46:02 - voice_handler_updated     - INFO     - Starting audio capture...
+2026-05-26 19:46:02 - voice_handler_updated     - INFO     - Recording audio (5 seconds)...
+2026-05-26 19:46:08 - voice_handler_updated     - INFO     - Recording complete (80000 samples)
+2026-05-26 19:46:08 - voice_handler_updated     - INFO     - Starting Whisper transcription...
+2026-05-26 19:46:09 - voice_handler_updated     - INFO     - Transcribed: 'Vale, andate a la casa'
+2026-05-26 19:46:09 - voice_handler_updated     - INFO     - Sending to LLM for processing...
+2026-05-26 19:46:10 - httpx                     - INFO     - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 19:46:10 - voice_handler_updated     - INFO     - LLM Response JSON:
+{
+  "action": "robot_command",
+  "data": "go_to_home",
+  "response": "Moviendo a la posici\u00f3n de inicio, a la casa."
+}
+2026-05-26 19:46:10 - voice_handler_updated     - INFO     - Voice processing complete
+2026-05-26 19:46:10 - __main__                  - INFO     - LISTEN_CYCLE: Transcribed: 'Vale, andate a la casa'
+2026-05-26 19:46:10 - __main__                  - INFO     - CONFIRMATION_NEEDED: I will execute command: go_to_home
+2026-05-26 19:46:10 - __main__                  - INFO     - ACTION: Robot command 'go_to_home'
+2026-05-26 19:46:10 - voice_handler_updated     - INFO     - Voice output queued: Moviendo a la posición de inicio, a la casa....
+2026-05-26 19:46:10 - robot_actions_integratedV4 - INFO     - Moving to position: home
+2026-05-26 19:46:10 - robot_actions_integratedV4 - INFO     - Moving to home: [200, 0, 200]
+2026-05-26 19:46:14 - robot_actions_integratedV4 - INFO     - Position 'home' reached
+2026-05-26 19:46:14 - __main__                  - INFO     - LISTEN_CYCLE: Entering finally block
+2026-05-26 19:46:14 - __main__                  - INFO     - LISTEN_CYCLE: Completed
+2026-05-26 19:46:27 - __main__                  - INFO     - Triggering listening session...
+2026-05-26 19:46:27 - __main__                  - INFO     - LISTEN_CYCLE: Started
+2026-05-26 19:46:27 - voice_handler_updated     - INFO     - Starting audio capture...
+2026-05-26 19:46:27 - voice_handler_updated     - INFO     - Recording audio (5 seconds)...
+2026-05-26 19:46:32 - voice_handler_updated     - INFO     - Recording complete (80000 samples)
+2026-05-26 19:46:32 - voice_handler_updated     - INFO     - Starting Whisper transcription...
+2026-05-26 19:46:34 - voice_handler_updated     - INFO     - Transcribed: 'Podes escribir la letra A.'
+2026-05-26 19:46:34 - voice_handler_updated     - INFO     - Sending to LLM for processing...
+2026-05-26 19:46:34 - httpx                     - INFO     - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 19:46:35 - voice_handler_updated     - INFO     - LLM Response JSON:
+{
+  "action": "write_name",
+  "data": "A",
+  "response": "\u00a1Claro! Puedo escribir la letra A. \u00bfEn qu\u00e9 posici\u00f3n te gustar\u00eda que la escriba?"
+}
+2026-05-26 19:46:35 - voice_handler_updated     - INFO     - Voice processing complete
+2026-05-26 19:46:35 - __main__                  - INFO     - LISTEN_CYCLE: Transcribed: 'Podes escribir la letra A.'
+2026-05-26 19:46:35 - __main__                  - INFO     - CONFIRMATION_NEEDED: I will write 'A' on the ball
+2026-05-26 19:46:35 - __main__                  - INFO     - ACTION: Writing name 'A'
+2026-05-26 19:46:35 - voice_handler_updated     - INFO     - Voice output queued: ¡Claro! Puedo escribir la letra A. ¿En qué posició...
+2026-05-26 19:46:35 - robot_actions_integratedV4 - INFO     - Starting full task...
+2026-05-26 19:46:35 - robot_actions_integratedV4 - INFO     - TASK: Moving to pen position...
+2026-05-26 19:46:35 - robot_actions_integratedV4 - INFO     - Moving to position: pen
+2026-05-26 19:46:35 - robot_actions_integratedV4 - INFO     - Moving to pen: [300, 200, 100]
+2026-05-26 19:46:37 - robot_actions_integratedV4 - INFO     - Position 'pen' reached
+2026-05-26 19:46:37 - robot_actions_integratedV4 - INFO     - TASK: Pen picked up (simulated)
+2026-05-26 19:46:37 - robot_actions_integratedV4 - INFO     - TASK: Writing 'A' on ball...
+2026-05-26 19:46:37 - robot_actions_integratedV4 - INFO     - Moving to position: writing_area
+2026-05-26 19:46:37 - robot_actions_integratedV4 - INFO     - Moving to writing_area: [250, 100, 85]
+2026-05-26 19:46:39 - robot_actions_integratedV4 - INFO     - Position 'writing_area' reached
+2026-05-26 19:46:39 - robot_actions_integratedV4 - INFO     - Writing text: A
+2026-05-26 19:46:39 - robot_actions_integratedV4 - INFO     - Moving to writing start position...
+2026-05-26 19:46:45 - robot_actions_integratedV4 - INFO     - Generating post-execution visualization...
+2026-05-26 19:46:45 - visualization_simple      - INFO     - Generating spherical 3D visualization for text: 'A'
+2026-05-26 19:46:45 - visualization_simple      - INFO     - Spherical visualization window created successfully
+2026-05-26 19:47:25 - robot_actions_integratedV4 - INFO     - Text writing completed
+2026-05-26 19:47:25 - robot_actions_integratedV4 - INFO     - TASK: Moving to pen position to put it down...
+2026-05-26 19:47:25 - robot_actions_integratedV4 - INFO     - Moving to position: pen
+2026-05-26 19:47:25 - robot_actions_integratedV4 - INFO     - Moving to pen: [300, 200, 100]
+2026-05-26 19:47:26 - robot_actions_integratedV4 - INFO     - Position 'pen' reached
+2026-05-26 19:47:26 - robot_actions_integratedV4 - INFO     - TASK: Pen put down (simulated)
+2026-05-26 19:47:26 - robot_actions_integratedV4 - INFO     - TASK: Moving to ball position...
+2026-05-26 19:47:26 - robot_actions_integratedV4 - INFO     - Moving to position: ball
+2026-05-26 19:47:26 - robot_actions_integratedV4 - INFO     - Moving to ball: [250, 100, 100]
+2026-05-26 19:47:28 - robot_actions_integratedV4 - INFO     - Position 'ball' reached
+2026-05-26 19:47:28 - robot_actions_integratedV4 - INFO     - TASK: Ball picked up (simulated)
+2026-05-26 19:47:28 - robot_actions_integratedV4 - INFO     - TASK: Moving to user position to deliver ball...
+2026-05-26 19:47:28 - robot_actions_integratedV4 - INFO     - Moving to position: user
+2026-05-26 19:47:28 - robot_actions_integratedV4 - INFO     - Moving to user: [526, -247, 282]
+2026-05-26 19:47:33 - robot_actions_integratedV4 - INFO     - Position 'user' reached
+2026-05-26 19:47:33 - robot_actions_integratedV4 - INFO     - TASK: Ball delivered to user
+2026-05-26 19:47:33 - robot_actions_integratedV4 - INFO     - Full task completed successfully
+2026-05-26 19:47:33 - __main__                  - INFO     - LISTEN_CYCLE: Entering finally block
+2026-05-26 19:47:33 - __main__                  - INFO     - LISTEN_CYCLE: Completed
+2026-05-26 19:47:44 - __main__                  - INFO     - Triggering listening session...
+2026-05-26 19:47:44 - __main__                  - INFO     - LISTEN_CYCLE: Started
+2026-05-26 19:47:44 - voice_handler_updated     - INFO     - Starting audio capture...
+2026-05-26 19:47:44 - voice_handler_updated     - INFO     - Recording audio (5 seconds)...
+2026-05-26 19:47:50 - voice_handler_updated     - INFO     - Recording complete (80000 samples)
+2026-05-26 19:47:50 - voice_handler_updated     - INFO     - Starting Whisper transcription...
+2026-05-26 19:47:51 - voice_handler_updated     - INFO     - Transcribed: 'bye bye'
+2026-05-26 19:47:51 - voice_handler_updated     - INFO     - Sending to LLM for processing...
+2026-05-26 19:47:52 - httpx                     - INFO     - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 19:47:52 - voice_handler_updated     - INFO     - LLM Response JSON:
+{
+  "action": "quit",
+  "data": null,
+  "response": "\u00a1Adi\u00f3s! Que tengas un excelente d\u00eda."
+}
+2026-05-26 19:47:52 - voice_handler_updated     - INFO     - Voice processing complete
+2026-05-26 19:47:52 - __main__                  - INFO     - LISTEN_CYCLE: Transcribed: 'bye bye'
+2026-05-26 19:47:52 - __main__                  - INFO     - CONFIRMATION_NEEDED: Ending session
+2026-05-26 19:47:52 - __main__                  - INFO     - ACTION: Quit command received
+2026-05-26 19:47:52 - voice_handler_updated     - INFO     - Voice output queued: ¡Adiós! Que tengas un excelente día....
+2026-05-26 19:47:52 - __main__                  - INFO     - LISTEN_CYCLE: Entering finally block
+2026-05-26 19:47:52 - __main__                  - INFO     - LISTEN_CYCLE: Completed
+2026-05-26 19:47:52 - __main__                  - INFO     - Starting shutdown sequence...
+2026-05-26 19:47:52 - __main__                  - INFO     - 
+============================== FINAL SESSION STATISTICS ==============================
+2026-05-26 19:47:52 - __main__                  - INFO     - ========================================================================================
+2026-05-26 19:47:52 - voice_handler_updated     - INFO     - Voice output queued: Goodbye!...
+2026-05-26 19:47:53 - __main__                  - INFO     - Stopping TTS worker...
+2026-05-26 19:47:53 - voice_handler_updated     - INFO     - Signaling TTS worker to stop...
+2026-05-26 19:47:55 - voice_handler_updated     - WARNING  - TTS worker did not stop gracefully.
+2026-05-26 19:47:55 - __main__                  - INFO     - Disconnecting robot...
+2026-05-26 19:47:56 - voice_handler_updated     - INFO     - TTS worker stopped
+2026-05-26 19:47:56 - robot_actions_integratedV4 - INFO     - Robot disconnected
+2026-05-26 19:47:56 - __main__                  - INFO     - Quitting pygame mixer...
+2026-05-26 19:47:56 - __main__                  - INFO     - Closing GUI...
+2026-05-26 19:47:56 - __main__                  - INFO     - System shutdown complete

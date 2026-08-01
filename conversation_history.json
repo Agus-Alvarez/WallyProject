@@ -1,0 +1,52 @@
+[
+  {
+    "user": "Puedes escribir Augustin en la pelota.",
+    "wally_response": "Wrote 'Augustin' on the ball",
+    "timestamp": "2026-05-24T17:46:04.738458"
+  },
+  {
+    "user": "Hi, Wally. How are you?",
+    "wally_response": "Hello! I'm always ready to assist you. How can I help you today?",
+    "timestamp": "2026-05-24T17:47:48.158308"
+  },
+  {
+    "user": "¿Cuál es tu pregunta, tu película preferida?",
+    "wally_response": "¡Me encantan las películas de ciencia ficción! No tengo una película preferida, pero disfruto mucho viendo 'Blade Runner' y '2001: Una odisea del espacio'.",
+    "timestamp": "2026-05-24T17:48:09.835082"
+  },
+  {
+    "user": "Tienes el director de Blade Runner.",
+    "wally_response": "¡Sí! Ridley Scott es el director de la película Blade Runner. ¿Te gustaría saber algo más sobre la película?",
+    "timestamp": "2026-05-24T17:48:35.190674"
+  },
+  {
+    "user": "es escribir una letra A",
+    "wally_response": "¡Claro! Puedo escribir una letra A. ¿En qué posición te gustaría que la escriba?",
+    "timestamp": "2026-05-24T17:50:09.205217"
+  },
+  {
+    "user": "Puedes escribir la letra A en la pelota.",
+    "wally_response": "Wrote 'A' on the ball",
+    "timestamp": "2026-05-24T17:51:05.937227"
+  },
+  {
+    "user": "hola uali como te va",
+    "wally_response": "¡Hola! Mi nombre es Wally. Siempre estoy listo para ayudarte. ¿En qué puedo asistirte hoy?",
+    "timestamp": "2026-05-25T20:12:57.232946"
+  },
+  {
+    "user": "Wally, podéis escribir la letra A en una pelota.",
+    "wally_response": "Wrote 'A' on the ball",
+    "timestamp": "2026-05-25T20:15:19.862742"
+  },
+  {
+    "user": "¿Cómo estás hoy?",
+    "wally_response": "¡Hola! Siempre estoy listo para ayudarte. ¿En qué puedo asistirte hoy?",
+    "timestamp": "2026-05-26T19:44:25.558708"
+  },
+  {
+    "user": "Podes escribir la letra A.",
+    "wally_response": "Wrote 'A' on the ball",
+    "timestamp": "2026-05-26T19:47:33.431711"
+  }
+]

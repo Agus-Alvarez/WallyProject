@@ -1,0 +1,36 @@
+{
+  "robot": {
+    "ip": "127.0.0.1",
+    "port": 502,
+    "positions_file": "positions.json",
+    "writing": {
+      "writing_height": 85,
+      "lift_height": 105,
+      "start_x": 250,
+      "start_y": 100,
+      "letter_width": 25,
+      "letter_height": 20,
+      "writing_speed": 30,
+      "move_speed": 100,
+      "ball_radius": 20
+    },
+    "default_positions": {
+      "home": {"x": 200, "y": 0, "z": 200, "description": "Home position"},
+      "pen": {"x": 300, "y": 200, "z": 100, "description": "Pen holder"},
+      "ball": {"x": 250, "y": 100, "z": 100, "description": "Ball location"},
+      "user": {"x": 526, "y": -247, "z": 282, "description": "User hand"},
+      "writing_area": {"x": 250, "y": 100, "z": 85, "description": "Writing area"}
+    }
+  },
+  "voice": {
+    "whisper_model": "base",
+    "whisper_device": "cpu",
+    "whisper_compute": "int8",
+    "audio_sample_rate": 16000,
+    "audio_duration": 5,
+    "audio_silence_threshold": 0.01,
+    "llm_model": "gpt-3.5-turbo",
+    "llm_temperature": 0.4,
+    "history_file": "conversation_history.json" 
+  }
+}
